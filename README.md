@@ -1,16 +1,36 @@
-## Hi there 👋
+# Howdy, I'm crystalsalazar 🪐
 
-<!--
-**crystalsalazar/crystalsalazar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creating with code. Self-taught developer.
 
-Here are some ideas to get you started:
+I'm a self-taught developer. Stay curious.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- `Dart`
+- `TypeScript & Next.js`
+- `OCaml`
+- `Haskell`
+- `C++ & Python`
+- `Java`
+- `Scala`
+
+## Quick intro
+
+- 📍 Based in Bilbao, Spain
+- 🎯 Interested in Python and Linux
+
+## What I'm up to
+
+- 🔨 Building my dotfiles
+- 🧪 Exploring automation
+
+## Random fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+## When I'm not coding
+
+- Never far from running
+- Will happily debate editor themes
+
+_Thanks for stopping by!_
